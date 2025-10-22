@@ -1,0 +1,5 @@
+{
+  "name": "Abamsadventure",
+  "description": "A game for partners/friends to take turns answering unique, AI-generated bonding questions. Each turn is timed, with random, non-repeating numbers assigned to each question.",
+  "requestFramePermissions": []
+}
